@@ -5,7 +5,7 @@ Proyek UAS Pemrograman Dasar, Teknologi Informasi, Fakultas Vokasi Universitas B
 Aplikasi terminal untuk mencatat peminjaman buku di "Perpustakaan Cendekia": mencatat peminjaman baru, melihat daftar dan detail, mengubah data atau mencatat pengembalian, menghapus, dan mencari peminjaman. Aplikasi juga menghitung denda keterlambatan (Rp1.000 per hari). Data disimpan di memori dalam bentuk array of object.
 
 - **Kelas / Kelompok:** T1G / Kelompok 08
-- **Repository (Public):** https://github.com/&lt;username-pemilik-repo&gt;/uas-peminjaman-buku
+- **Repository (Public):** https://github.com/dharrispratama-TI/UAS---PEMDAS
 
 ## Anggota Tim dan Pembagian Tugas
 
