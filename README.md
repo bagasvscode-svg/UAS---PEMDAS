@@ -9,11 +9,11 @@ Aplikasi terminal untuk mencatat peminjaman buku di "Perpustakaan Cendekia": men
 
 ## Anggota Tim dan Pembagian Tugas
 
-| No | Nama | NIM | Akun GitHub | Fitur / Bagian Kode yang Dikerjakan | Pull Request Utama |
-|----|------|-----|-------------|--------------------------------------|--------------------|
-| 1 | Danial Rajwa Harris Pratama | 263140707111057 | @&lt;username1&gt; | Setup repository, struktur data dan seed (BLOK 0), fungsi input terminal, menu utama (loop), fitur **Create** dan validasinya (BLOK 1) | _diisi setelah PR dibuat_ |
-| 2 | Cristian Lambok Marshel | 263140707111077 | @&lt;username2&gt; | Fungsi validasi input (`bacaBilanganBulat`, `bacaTeksWajib`, `bacaKonfirmasi`), fitur **Read** dan **Update/pengembalian** (BLOK 2), flowchart dan Bab II laporan | _diisi setelah PR dibuat_ |
-| 3 | Bagas Febrianto | 263140707111078 | @&lt;username3&gt; | Fungsi utilitas dan perhitungan (`formatRupiah`, `hitungDenda`, `tentukanStatus`, `hitungRingkasan`, `cariPeminjamanById`), fitur **Delete** dan **Search** (BLOK 3), README dan Bab I laporan | _diisi setelah PR dibuat_ |
+| No | Nama | NIM | Akun GitHub | Fitur / Bagian Kode yang Dikerjakan 
+|----|------|-----|-------------|--------------------------------------
+| 1 | Danial Rajwa Harris Pratama | 263140707111057 | @&lt;username1&gt; | Setup repository, struktur data dan seed (BLOK 0), fungsi input terminal, menu utama (loop), fitur **Create** dan validasinya (BLOK 1) 
+| 2 | Cristian Lambok Marshel | 263140707111077 | @&lt;username2&gt; | Fungsi validasi input (`bacaBilanganBulat`, `bacaTeksWajib`, `bacaKonfirmasi`), fitur **Read** dan **Update/pengembalian** (BLOK 2), flowchart dan Bab II laporan | 
+| 3 | Bagas Febrianto | 263140707111078 | @&lt;username3&gt; | Fungsi utilitas dan perhitungan (`formatRupiah`, `hitungDenda`, `tentukanStatus`, `hitungRingkasan`, `cariPeminjamanById`), fitur **Delete** dan **Search** (BLOK 3), README dan Bab I laporan | 
 
 Kode di `src/index.ts` dibagi per BLOK sesuai tabel di atas agar tiap anggota bisa bekerja di branch masing-masing tanpa sering bentrok.
 
